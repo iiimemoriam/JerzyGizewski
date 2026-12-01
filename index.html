@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jerzy Giżewski — Pamięć</title>
+<meta name="description" content="Jerzy Giżewski — strona pamięci i biografia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap&subset=latin-ext" rel="stylesheet">
+<style>
+:root{
+  --night:#111214;
+  --slate:#17181b;
+  --line:#2b2d31;
+  --text:#ece8e0;
+  --muted:#a3a5ab;
+  --flame:#d19a4a;
+  --frame:#4a3f28;
+  --display:"Cormorant Garamond",Georgia,serif;
+  --body:"Cormorant Garamond",Georgia,serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(ellipse at 50% 0%,#202225,rgba(0,0,0,0) 70%) top/100% 900px no-repeat,var(--night);color:var(--text);font:400 20px/1.55 var(--body);-webkit-font-smoothing:antialiased;text-align:center}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--flame);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:.01em;text-wrap:balance;line-height:1.1}
+.eyebrow{font-size:.85rem;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--flame)}
+
+.hero{padding:64px 0 40px}
+.portrait{width:min(360px,84%);margin:0 auto 36px;border:1px solid var(--flame);padding:8px}
+.portrait .ph{aspect-ratio:3/4;display:grid;place-items:center;position:relative;background:linear-gradient(160deg,#1c1d20,#0d0e10 60%,#17181b)}
+.portrait .ph::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 100%,rgba(209,154,74,.25),transparent 60%)}
+.portrait .ph span{font-family:var(--display);font-size:4.2rem;letter-spacing:.12em;color:var(--flame);position:relative;z-index:1}
+.portrait img{display:block;width:100%;height:auto}
+.hero h1{font-size:clamp(3rem,7vw,5.4rem);margin:22px 0 14px;line-height:1.12}
+.dates{color:var(--muted);font-size:1.25rem;letter-spacing:.14em}
+.lead{max-width:32em;margin:0 auto;color:var(--muted);font-size:1.3rem;font-style:italic}
+
+.divider{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--flame);padding:28px 0;font-size:1.15rem;line-height:1}
+.divider::before,.divider::after{content:"";width:64px;height:1px;background:var(--flame);opacity:.75}
+
+section{padding:40px 0 48px}
+.narrow{max-width:760px;margin-inline:auto}
+section h2{font-size:clamp(2.2rem,5vw,3.2rem);margin:14px 0 30px}
+.bio p{color:var(--muted);font-size:1.2rem;line-height:1.85}
+.bio p+p{margin-top:18px}
+
+.timeline{list-style:none;padding:0;margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:44px 56px;text-align:center}
+.timeline .num{display:block;font-family:var(--display);font-size:2.1rem;line-height:1;color:var(--flame);margin-bottom:14px}
+.timeline h3{font-size:1.55rem;font-weight:500;margin-bottom:8px}
+.timeline p{color:var(--muted);font-size:1.15rem;line-height:1.7}
+@media (max-width:560px){.timeline{grid-template-columns:1fr;gap:32px}}
+
+blockquote{color:var(--flame);max-width:30em;margin:0 auto;font-size:1.53rem;font-style:italic;line-height:1.4}
+blockquote cite{display:block;margin-top:16px;font-style:normal;font-size:.85rem;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--flame)}
+
+.btn{display:inline-block;text-decoration:none;padding:15px 34px;font-weight:500;font-size:.88rem;letter-spacing:.26em;text-transform:uppercase;border:1px solid var(--flame);color:var(--flame);background:transparent;transition:background .2s,color .2s}
+.btn:hover{background:var(--flame);color:#111214}
+.films{display:grid;gap:16px;justify-items:center;margin-top:8px}
+
+.todo{color:var(--flame);font-style:italic}
+.prayer{padding:24px 0 56px;color:var(--muted);font-style:italic;font-size:1.3rem}
+.prayer::before{content:"✝";display:block;color:var(--flame);font-style:normal;margin-bottom:10px}
+
+footer{border-top:1px solid var(--line);padding:44px 0;color:var(--muted);font-size:1.02rem}
+footer{padding:56px 0}
+.f-small{font-size:.5808rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.f-brand{display:inline-block;margin:26px 0 22px;font-size:1.5972rem;letter-spacing:.1em;text-decoration:none;color:var(--flame)}
+.f-brand b{font-weight:400;color:var(--flame)}
+.f-rule{width:64px;height:1px;background:var(--flame);opacity:.75;margin:0 auto 22px}
+.f-copy{margin-top:26px;font-size:.6171rem;letter-spacing:.2em;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="portrait">
+      <!-- Aby wstawić zdjęcie: zastąp blok .ph tagiem <img src="portret.jpg" alt="Jerzy Giżewski"> -->
+      <img src="portret.jpg" width="900" height="1234" alt="Jerzy Giżewski">
+    </div>
+    <p class="eyebrow">Ś.P.</p>
+    <h1>Jerzy Giżewski</h1>
+    <p class="dates">10 stycznia 1926 — 16 września 2001</p>
+    <div class="divider" aria-hidden="true"><span>✦</span></div>
+    <p class="lead">Człowiek dobry, życzliwy i oddany innym – mistrz swojego fachu, kochający ojciec.</p>
+  </div>
+</header>
+
+<main>
+  <section class="bio">
+    <div class="wrap narrow">
+      <p class="eyebrow">Biografia</p>
+      <h2>Życiorys</h2>
+      <p>Jerzy Giżewski urodził się w 1926 roku w Bielsku Podlaskim, gdzie spędził swoje dzieciństwo, również w trudnych latach wojny. W późniejszym okresie życia, wraz z matką Eugenią i dwoma braćmi, Piotrem i Anatolem, przeniósł się do Warszawy. To właśnie w stolicy rozpoczęła się jego zawodowa droga, która na wiele lat związała go z fryzjerstwem – zawodem, który stał się nie tylko jego pracą, ale również prawdziwą pasją.</p>
+      <p>Z zaangażowaniem, talentem i wytrwałością rozwijał swoje umiejętności, zdobywając mistrzostwo w fryzjerstwie damskim i męskim. Jego profesjonalizm i zamiłowanie do zawodu zaowocowały licznymi sukcesami. Brał udział w wielu konkursach fryzjerskich, w których zdobywał nagrody i uznanie. Praca była dla niego czymś więcej niż codziennym obowiązkiem – była ważną częścią jego życia, źródłem satysfakcji i dumy.</p>
+      <p>W życiu osobistym ważne miejsce zajmowali jego bliscy. Był ojcem Katarzyny i Pawła, a rodzinne chwile, szczególnie te związane z narodzinami dzieci, należały do najważniejszych momentów jego życia.</p>
+      <p>Zapamiętany zostanie jako człowiek serdeczny, życzliwy i uczynny. Miał w sobie naturalną dobroć, potrafił odnosić się do innych z ciepłem i chętnie służył pomocą. Była to życzliwość, która nie potrzebowała wielkich słów, lecz wyrażała się w codziennym zachowaniu, w relacjach z ludźmi i w zwyczajnej ludzkiej przyzwoitości.</p>
+      <p>Lubił odpoczywać, wyjeżdżać na wczasy, oglądać telewizję, szczególnie mecze piłkarskie, oraz śledzić różne wydarzenia sportowe. Te drobne przyjemności, codzienne zainteresowania i chwile wytchnienia również tworzyły obraz człowieka, którego życie miało swój rytm, swoje radości i wyjątkowe momenty.</p>
+      <p>Dziś pozostaje pamięć o jego życiu, o drodze, którą przeszedł, o pracy, której poświęcił wiele lat, o ludziach, których spotkał, i o dobroci, którą potrafił dzielić z innymi.</p>
+      <p>Pozostanie w pamięci i sercach tych, którzy go znali, kochali i byli częścią jego życia.</p>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true"><span>✦</span></div>
+
+  <section>
+    <div class="wrap">
+      <blockquote>„Człowiek odchodzi, lecz miłość, którą pozostawił, nigdy nie przemija. Żyje w naszych sercach, wspomnieniach i wszystkim, czego nas nauczył.”</blockquote>
+    </div>
+  </section>
+
+
+  <div class="divider" aria-hidden="true"><span>✦</span></div>
+
+  <section>
+    <div class="wrap narrow">
+                  <div class="films">
+        <a class="btn" href="https://youtu.be/vituVayNUyA" target="_blank" rel="noopener">▶ <span>Film wspomnieniowy</span></a>
+      </div>
+    </div>
+  </section>
+
+  <p class="prayer">Wieczny odpoczynek racz mu dać, Panie</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="f-small">ELEGANCKIE STRONY PAMIĄTKOWE</p>
+    <a class="f-brand" href="https://iiinmemoriam.pl/" target="_blank" rel="noopener">© iiinmemoriam<b>.pl</b></a>
+  </div>
+</footer>
+
+</body>
+</html>
